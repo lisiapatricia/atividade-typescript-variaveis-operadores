@@ -1,0 +1,7 @@
+let nota: number | string;
+
+nota = 9.5;
+console.log(`Valor: ${nota} | Tipo: ${typeof nota}`);
+
+nota = "Dez";
+console.log(`Valor: ${nota} | Tipo: ${typeof nota}`);
